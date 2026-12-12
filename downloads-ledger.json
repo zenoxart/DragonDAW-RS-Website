@@ -1,6 +1,6 @@
 {
   "repo": "zenoxart/DragonDAW-RS",
-  "total": 6576,
+  "total": 6580,
   "mirror": {
     "tag": "mirror-nightly-46c8d8c",
     "publishedAt": "2026-11-23T11:23:53Z",
@@ -761,28 +761,28 @@
       "release": "mirror-nightly-46c8d8c",
       "count": 2,
       "firstSeen": "2026-11-23T11:23:57.577Z",
-      "lastSeen": "2026-12-12T07:31:51.490Z"
+      "lastSeen": "2026-12-12T07:42:25.329Z"
     },
     "782659169": {
       "name": "dragon-daw-nightly-46c8d8c-macos-arm64.tar.gz",
       "release": "mirror-nightly-46c8d8c",
       "count": 1,
       "firstSeen": "2026-11-23T11:23:57.577Z",
-      "lastSeen": "2026-12-12T07:31:51.490Z"
+      "lastSeen": "2026-12-12T07:42:25.329Z"
     },
     "782659171": {
       "name": "dragon-daw-nightly-46c8d8c-linux-x86_64.tar.gz",
       "release": "mirror-nightly-46c8d8c",
       "count": 1,
       "firstSeen": "2026-11-23T11:23:57.577Z",
-      "lastSeen": "2026-12-12T07:31:51.490Z"
+      "lastSeen": "2026-12-12T07:42:25.329Z"
     },
     "782659173": {
       "name": "dragon-daw-nightly-46c8d8c-macos-x86_64.tar.gz",
       "release": "mirror-nightly-46c8d8c",
       "count": 1,
       "firstSeen": "2026-11-23T11:23:57.577Z",
-      "lastSeen": "2026-12-12T07:31:51.490Z"
+      "lastSeen": "2026-12-12T07:42:25.329Z"
     },
     "782716883": {
       "name": "dragon-daw-nightly-1a9a219-windows-x86_64.zip",
@@ -1123,30 +1123,30 @@
     "861548763": {
       "name": "dragon-daw-nightly-10cdbd1-windows-x86_64.zip",
       "release": "nightly",
-      "count": 162,
+      "count": 163,
       "firstSeen": "2026-12-10T17:50:55.810Z",
-      "lastSeen": "2026-12-12T07:31:51.490Z"
+      "lastSeen": "2026-12-12T07:42:25.329Z"
     },
     "861548768": {
       "name": "dragon-daw-nightly-10cdbd1-macos-arm64.tar.gz",
       "release": "nightly",
-      "count": 160,
+      "count": 161,
       "firstSeen": "2026-12-10T17:50:55.810Z",
-      "lastSeen": "2026-12-12T07:31:51.490Z"
+      "lastSeen": "2026-12-12T07:42:25.329Z"
     },
     "861548771": {
       "name": "dragon-daw-nightly-10cdbd1-macos-x86_64.tar.gz",
       "release": "nightly",
-      "count": 160,
+      "count": 161,
       "firstSeen": "2026-12-10T17:50:55.810Z",
-      "lastSeen": "2026-12-12T07:31:51.490Z"
+      "lastSeen": "2026-12-12T07:42:25.329Z"
     },
     "861548779": {
       "name": "dragon-daw-nightly-10cdbd1-linux-x86_64.tar.gz",
       "release": "nightly",
-      "count": 160,
+      "count": 161,
       "firstSeen": "2026-12-10T17:50:55.810Z",
-      "lastSeen": "2026-12-12T07:31:51.490Z"
+      "lastSeen": "2026-12-12T07:42:25.329Z"
     }
   }
 }
