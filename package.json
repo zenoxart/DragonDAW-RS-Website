@@ -10,7 +10,7 @@
     "stats": "node scripts/fetch-downloads.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
     "@fontsource/jetbrains-mono": "^5.3.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
